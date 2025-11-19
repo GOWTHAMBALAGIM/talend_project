@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Cp1hgcUFEfC0MOEEyJ59Ng" name="PlantDictionary_Sheet" dataPackage="_Cp1hgsUFEfC0MOEEyJ59Ng" Server="Localhost 127.0.0.1" FilePath="C:/Program Files (x86)/Talend-Studio/studio/workspace/Output_Files/Plant_Dictionary.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Cp1hgsUFEfC0MOEEyJ59Ng" name="default" dataManager="_Cp1hgcUFEfC0MOEEyJ59Ng">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Cp1hg8UFEfC0MOEEyJ59Ng" id="_52QMAMUEEfC0MOEEyJ59Ng" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Cp1hhMUFEfC0MOEEyJ59Ng" label="Plant_ID" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Cp1hhcUFEfC0MOEEyJ59Ng" label="Plant_Type" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
